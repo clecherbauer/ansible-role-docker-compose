@@ -1,0 +1,8 @@
+---
+
+- name: install docker-compose requirements
+  package:
+    name: "{{ item }}"
+    state: latest
+  loop:
+    - docker-compose
